@@ -1,0 +1,8 @@
+venv/
+.venv/
+.vscode/
+models/
+input_videos/
+output_videos/
+stubs/
+*.pt
